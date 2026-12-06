@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+python3 -B -m unittest discover -s tests -p 'test_*.py' -v
+status=0
+output=$(python3 -B -m allowed_signers_check samples/clean.allowed_signers --at 202612011230Z) || status=$?
+[[ $status == 0 && -z "$output" ]]
+for sample in errors warnings shadowed; do
+  args=()
+  if [[ "$sample" == warnings ]]; then args=(--at 20261205000000Z); fi
+  status=0
+  output=$(python3 -B -m allowed_signers_check "samples/$sample.allowed_signers" "${args[@]}") || status=$?
+  [[ $status == 1 ]]
+  [[ "$output" == "$(cat "samples/$sample.expected")" ]]
+done
+tmpdir=$(mktemp -d)
+trap 'rm -rf "$tmpdir"' EXIT
+printf 'user@example ssh-ed25519 \xff\xfe\n' > "$tmpdir/invalid_utf8.bin"
+for path in "$tmpdir/invalid_utf8.bin" samples/does_not_exist; do
+  status=0
+  python3 -B -m allowed_signers_check "$path" >/dev/null 2>/dev/null || status=$?
+  [[ $status == 2 ]]
+done
+if find . -type d -name __pycache__ -print -quit | grep -q .; then exit 1; fi

@@ -1,0 +1,4 @@
+1: warning: any-namespace: no namespaces= option; key also verifies file and other signature namespaces
+2: warning: shadowed: line 1 accepts the same key without namespaces, valid-*; ssh-keygen stops at the first accepting line
+4: warning: shadowed: line 3 accepts the same key without valid-*; ssh-keygen stops at the first accepting line
+5: warning: namespace-excludes: namespaces="file" excludes target namespace "git"

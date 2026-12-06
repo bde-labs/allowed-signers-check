@@ -1,0 +1,7 @@
+# Synthetic keys
+
+user@example namespaces="git" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAESIzRFVmd4iZqrvM3e7wARIjNEVWZ3iJmqu8zd7v8Q
+user@example namespaces="git",valid-after="20261201Z",valid-before="20261202Z" ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAgBBUmN0hZanuMna6/0OHyAxQlNkdYaXqLnK2+z+DxAhM=
+user@example namespaces="git" ecdsa-sha2-nistp384 AAAAE2VjZHNhLXNoYTItbmlzdHAzODQAAAAgBRYnOElaa3yNnq/A0eLzBBUmN0hZanuMna6/0OHyAxQ=
+user@example namespaces="git" ecdsa-sha2-nistp521 AAAAE2VjZHNhLXNoYTItbmlzdHA1MjEAAAAgBhcoOUpbbH2On7DB0uP0BRYnOElaa3yNnq/A0eLzBBU=
+user@example namespaces="git" ssh-rsa AAAAB3NzaC1yc2EAAAAgCRorPE1eb4CRorPE1eb3CBkqO0xdbn+QobLD1OX2Bxg=

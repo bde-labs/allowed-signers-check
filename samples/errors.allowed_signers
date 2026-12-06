@@ -1,0 +1,16 @@
+user@example
+user@example ssh-ed25519
+user@example ssh-dss AAAAB3NzaC1kc3MAAAAgChssPU5fcIGSo7TF1uf4CRorPE1eb4CRorPE1eb3CBk=
+user@example ssh-unknown AAAA
+user@example ssh-ed25519 !!!!
+user@example ssh-ed25519 AAAAEHNob3J0
+user@example ssh-rsa AAAAC3NzaC1lZDI1NTE5AAAAIAESIzRFVmd4iZqrvM3e7wARIjNEVWZ3iJmqu8zd7v8Q
+user@example namespace="git" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAESIzRFVmd4iZqrvM3e7wARIjNEVWZ3iJmqu8zd7v8Q
+user@example namespaces=git ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAESIzRFVmd4iZqrvM3e7wARIjNEVWZ3iJmqu8zd7v8Q
+user@example namespaces="git
+user@example namespaces="git",namespaces="git" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAESIzRFVmd4iZqrvM3e7wARIjNEVWZ3iJmqu8zd7v8Q
+user@example cert-authority, ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAESIzRFVmd4iZqrvM3e7wARIjNEVWZ3iJmqu8zd7v8Q
+user@example valid-before="2026120112Z" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAESIzRFVmd4iZqrvM3e7wARIjNEVWZ3iJmqu8zd7v8Q
+user@example valid-after="19700101Z" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAESIzRFVmd4iZqrvM3e7wARIjNEVWZ3iJmqu8zd7v8Q
+user@example valid-after="20261202Z",valid-before="20261201Z" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAESIzRFVmd4iZqrvM3e7wARIjNEVWZ3iJmqu8zd7v8Q
+!user@example namespaces="git" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAESIzRFVmd4iZqrvM3e7wARIjNEVWZ3iJmqu8zd7v8Q

@@ -1,0 +1,8 @@
+User@example namespaces="git" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAESIzRFVmd4iZqrvM3e7wARIjNEVWZ3iJmqu8zd7v8Q
+user@example,,other@example-org namespaces="git" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAESIzRFVmd4iZqrvM3e7wARIjNEVWZ3iJmqu8zd7v8Q
+* cert-authority,namespaces="git" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAESIzRFVmd4iZqrvM3e7wARIjNEVWZ3iJmqu8zd7v8Q
+user@example ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAESIzRFVmd4iZqrvM3e7wARIjNEVWZ3iJmqu8zd7v8Q
+user4@example namespaces="file,!git" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAESIzRFVmd4iZqrvM3e7wARIjNEVWZ3iJmqu8zd7v8Q
+user5@example namespaces="git",valid-after="20261201",valid-before="20261210" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAESIzRFVmd4iZqrvM3e7wARIjNEVWZ3iJmqu8zd7v8Q
+user6@example namespaces="git",valid-after="20261206Z" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAESIzRFVmd4iZqrvM3e7wARIjNEVWZ3iJmqu8zd7v8Q
+user7@example namespaces="git",valid-before="20261204Z" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAESIzRFVmd4iZqrvM3e7wARIjNEVWZ3iJmqu8zd7v8Q

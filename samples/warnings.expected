@@ -1,0 +1,9 @@
+1: warning: uppercase-principal: principals matching is case-sensitive in OpenSSH
+2: warning: empty-pattern: principals list contains an empty pattern that only matches an empty principal
+3: warning: ca-trusts-everyone: cert-authority with bare * or *@* trusts every principal signed by the CA
+4: warning: any-namespace: no namespaces= option; key also verifies file and other signature namespaces
+5: warning: namespace-excludes: namespaces="file,!git" excludes target namespace "git"
+6: warning: zone-less-time: valid-after has no Z or UTC suffix; ssh-keygen reads it in the verifier local time zone
+6: warning: zone-less-time: valid-before has no Z or UTC suffix; ssh-keygen reads it in the verifier local time zone
+7: warning: not-yet-valid: verify time is before valid-after
+8: warning: expired: verify time is after valid-before; Git checks the signer-chosen commit time, so expiry is a rotation aid, not a security control

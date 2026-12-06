@@ -1,0 +1,8 @@
+a@example ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAESIzRFVmd4iZqrvM3e7wARIjNEVWZ3iJmqu8zd7v8Q
+a@example namespaces="git",valid-after="20261201Z" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAESIzRFVmd4iZqrvM3e7wARIjNEVWZ3iJmqu8zd7v8Q
+b@example namespaces="git" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAITJDVGV2h5ipusvc7f8AESIzRFVmd4iZqrvM3e7wAR
+b@example namespaces="git",valid-after="20261201Z" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAITJDVGV2h5ipusvc7f8AESIzRFVmd4iZqrvM3e7wAR
+c@example namespaces="file" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAMUJTZHWGl6i5ytvs/g8QITJDVGV2h5ipusvc7f8AES
+c@example namespaces="git",valid-after="20261201Z" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAMUJTZHWGl6i5ytvs/g8QITJDVGV2h5ipusvc7f8AES
+*@example-org,!d@example-org namespaces="git" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAESIzRFVmd4iZqrvM3e7wARIjNEVWZ3iJmqu8zd7v8Q
+d@example-org namespaces="git",valid-after="20261201Z" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAESIzRFVmd4iZqrvM3e7wARIjNEVWZ3iJmqu8zd7v8Q
