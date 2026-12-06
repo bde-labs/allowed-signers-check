@@ -1,0 +1,16 @@
+1: error: missing-key: skipped by ssh-keygen: missing keytype and base64 key
+2: error: missing-key: skipped by ssh-keygen: missing base64 key
+3: error: removed-keytype: skipped by ssh-keygen: ssh-dss (DSA) was removed in OpenSSH 10.0
+4: error: line-shape: skipped by ssh-keygen: unsupported keytype 'ssh-unknown'
+5: error: line-shape: skipped by ssh-keygen: invalid base64 key blob
+6: error: line-shape: skipped by ssh-keygen: truncated SSH wire key type string
+7: error: key-type-mismatch: skipped by ssh-keygen: SSH wire key type does not match keytype column
+8: error: unknown-option: skipped by ssh-keygen: unknown key option
+9: error: missing-start-quote: skipped by ssh-keygen: missing start quote in "namespaces"
+10: error: missing-end-quote: skipped by ssh-keygen: missing end quote in "namespaces"
+11: error: duplicate-option: skipped by ssh-keygen: multiple "namespaces" clauses
+12: error: unexpected-end: skipped by ssh-keygen: unexpected end-of-options after trailing comma
+13: error: bad-time: skipped by ssh-keygen: invalid "valid-before" time (expected 8, 12, or 14 digits)
+14: error: bad-time: skipped by ssh-keygen: invalid "valid-after" time (timestamp must be after 1970-01-01T00:00:00Z)
+15: error: inverted-validity: skipped by ssh-keygen: "valid-before" is at or before "valid-after"
+16: error: negation-only: principals list has only negated patterns and can never match
